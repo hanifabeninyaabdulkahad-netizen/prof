@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanif's Tech</title>
+    <link
+    href="https://fonts.googleapis.com/css2
+    ?family=poppins:wght@400;600;800&display=
+    swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:poppins',sans-serif;
+        }
+        body{
+            background:#0b0f19;
+            color:white;
+        }
+
+        /* HEADER */
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px;
+        }
+        .logo{
+            font-weight:800;
+            font-size:24px;
+        }
+        .logo span{
+            color:#00bfff;
+        }
+        .menu-btn{
+            font-size:28px;
+            cursor:pointer;
+        }
+        /* HERO */
+        .hero{
+            text-align:center;
+            padding:100px 20px;
+        }
+        .badge{
+            display:inline-block;
+            background:rgba(255,255,255,0,05);
+            padding:10px 25px;
+            border-radius:30px;
+            color:#00bfff;
+            font-size:13px;
+            margin-bottom:25px;
+         }
+         .hero h1{
+            font-size:38px;
+            font-weight:800;
+            line-height:1.3;
+         }
+         .hero h1 span{
+            color:#00bfff;
+         }
+         .hero p{
+            max-width:600px;
+            margin:25px auto;
+            color:#b3b3b3;
+         }
+         .btn{
+            display:inline-block;
+            padding:15px 40px;
+            border-radius:40px;
+            text-decoration:none;
+            margin:10px;
+            font-weight:600;
+         }
+         .btn-primary{
+            background:linear-gradient(45deg,#00bfff,#0072ff);
+            color:white;
+         }
+         .btn-outline{
+            border:1px solid #333;
+            color:white;
+         }
+         /* SERVICES */
+         .services{
+            padding:80px 20px;
+            text-align:center;
+         }
+         .services h2{
+            margin-bottom:40px;
+            font-size:30px;
+         }
+         .service-box{
+            background:#111827;
+            padding:25px;
+            margin:15px auto;
+            max-width:350px;
+            border-radius:15px;
+         }
+         /* ABOUT */
+         .about{
+            padding:80px 20px;
+            text-align:center;
+            background:#0f172a;
+         }
+         .about h2{
+            font-size:30px;
+            margin-bottom:30px;
+         }
+         .about-box{
+            max-width:700px;
+            margin:auto;
+            background:#111827;
+            padding:30px;
+            border-radius:15px;
+            color:#b3b3b3;
+            line-height:1.8;
+         }
+         /* CONTACT */
+         .contact{
+            padding:80px;
+            text-align:center;
+         }
+         .contact h2{
+            margin-bottom:20px;
+         }
+         .contact p{
+            margin:10px 0;
+            color:#b3b3b3;
+         }
+         /* FOOTER */
+         footer{
+            text-align:center;
+            padding:20px;
+            background:#111827;
+            margin-top:40px;
+            font-size:14px;
+         }
+         /* MOBILE MENU */
+         .mobile-menu{
+            position:fixed;
+            top:0;
+            right:-100%;
+            width:100%;
+            height:100vh;
+            background:#0b0f19;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            transition:0.4s;
+            z-index:1000;
+         }
+         .mobile-menu a{
+            color:#aaa;
+            text-decoration:none;
+            font-size:22px;
+            margin:20px 0;
+         }
+         .close-btn{
+            position:absolute;
+            top:20px;
+            right:25px;
+            font-size:28px;
+            cursor:pointer;
+         }
+         /* WHATSAPP BUTTON */
+         .whatsapp{
+            position:fixed;
+            bottom:20px;
+            right:20px;
+            background:#25D366;
+            color:white;
+            padding:15px;
+            border-radius:50%;
+            font-size:20px;
+            text-decoration:none;
+         }
+         
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Hanif's <span>Tech</span></div>
+        <div class="menu-btn"
+        oneclick="openMenu()">&#9776;</div>
+    </header>
+    <div class="mobile-menu" id="mobilemenu">
+        <div class="close-btn"
+        onclick="closemenu()">X</div>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <section class="hero">
+        <div class="badge">PROFESSIONAL PC SERVICES IN GHANA
+        </div>
+        <H1>We fix & activate <span>Windows and office</span><br>for your PC</H1>
+        <p>
+            Hanif's Tech provides Windows installation, Microsoft office activation,
+              PC unlocking, system repair, and complete computer support.
+                 Fast, reliable, and afforadable service.
+            </p>
+            <a href="https://wa.me/233504277030"
+            class="btn btn-primary">Get support</a>
+            <a href="#services" class="btn 
+            btn-outline">Our Services</a>
+    </section>
+      
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">Windows Installation & Ativation</div>
+            <div class="service-box">Microsoft Office Installation & Activation</div>
+            <div class="service-box">PC Unlocking & Password Reset</div>
+            <div class="service-box">System Troubleshooting & Repairs</div>
+   </section>
+
+   <section class="about" id="about">
+    <h2>About Hanif's Tech</h2>
+    <div class="about-box">
+        <p>
+            Hanif's Tech is a professional computer support service based in Ghana, specializing in Windows installation and activation, pc unlockingand complete system Troubleshooting.
+        </p>
+        <p>
+            With experience and technical knowledge, we provide fast, reliable and afforadable for students, bussinesses, and individual who need their computers working perfectly.
+        </p>
+        <p>
+            Our mission is simple-to deliver trusted and quality pc services with honesty, speed, and professionalism.
+        </p>
+    </div>
+   </section>
+    
+   <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone</strong>0504277030</p>
+    <p><strong>Email</strong>
+hanifabeninyaabdulkahad@gmail.com</p>
+    <p>Available for home service and remote 
+    support.</p>
+   </section>
+
+   <footer>
+    &copy; 2026 Hanif's Tech. All Rights
+    Reserved.
+   </footer>
+
+   <a href="https://wa.me/233504277030"
+   class="whatsapp">&#128172;</a>
+
+   <script>
+    function openMenu(){
+
+        document.getElementById("mobileMenu").style.right="0";
+        }
+
+        function closemenu(){
+            
+            document.getElementById("mobileMenu").style.right="-100%";
+        }
+   </script>
+   
+</body>
+</html>
